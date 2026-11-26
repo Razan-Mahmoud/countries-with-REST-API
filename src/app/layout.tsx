@@ -17,8 +17,22 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Countries with REST APIs",
-  description: "Built with Next.js, Tailwind CSS and TypeScript",
+  openGraph: {
+    title: "Countries With REST APIs",
+    description:
+      "Explore countries worldwide with quick access to flags, capitals, and currencies in one easy-to-browse guide.",
+    type: "website",
+    siteName: "Where in the world?",
+    url: "https://rest-countries-api-mu-five.vercel.app/",
+    images: [
+      {
+        url: "https://rest-countries-api-mu-five.vercel.app/",
+        width: 1200,
+        height: 630,
+        alt: "Countries With REST APIs Preview",
+      },
+    ],
+  },
 };
 
 export default function RootLayout({

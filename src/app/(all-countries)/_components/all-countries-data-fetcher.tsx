@@ -96,7 +96,7 @@ export default async function CountryDataFetcher({
               {/* Country details */}
               <div className="px-5 py-3">
                 {/* Country official name */}
-                <h3 className="pb-2 font-bold">{country.names.official}</h3>
+                <h2 className="pb-2 font-bold">{country.names.official}</h2>
 
                 {/* Population */}
                 <p className="font-semibold">
