@@ -17,10 +17,10 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
+  title: "Countries With REST APIs",
+  description:
+    "Explore countries worldwide with quick access to flags, capitals, and currencies in one easy-to-browse guide.",
   openGraph: {
-    title: "Countries With REST APIs",
-    description:
-      "Explore countries worldwide with quick access to flags, capitals, and currencies in one easy-to-browse guide.",
     type: "website",
     siteName: "Where in the world?",
     url: "https://rest-countries-api-mu-five.vercel.app/",
